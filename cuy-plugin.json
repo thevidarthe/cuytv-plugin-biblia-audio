@@ -1,7 +1,7 @@
 {
   "id": "cuytv-plugin-biblia-audio",
   "name": "Biblia en audio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "apiVersion": 35,
   "entry": "provider.mjs",
   "author": "Cuy TV",
